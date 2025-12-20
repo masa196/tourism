@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "483065279974",
+    "project_id": "projecttourismmangment",
+    "storage_bucket": "projecttourismmangment.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483065279974:android:fe5029c4badb6f262f1227",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3O1tt-Ug3ET4aIEsQ_rWKzisPlr7NRWU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
